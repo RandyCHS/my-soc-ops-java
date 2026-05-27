@@ -18,7 +18,7 @@
     <description>Social Bingo game for in-person mixers</description>
 
     <properties>
-        <java.version>25</java.version>
+        <java.version>21</java.version>
     </properties>
 
     <dependencies>
